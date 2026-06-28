@@ -8,6 +8,7 @@ namespace CapaDatos
 {
     public class Conexion
     {
+        //static public string cn = "Data Source=DESKTOP-TFV0QBE\\MSSQLSERVER1;Initial Catalog=BD_Creditos;Integrated Security=True";
         static public string cn = "Data Source=DESKTOP-TFV0QBE\\MSSQLSERVER1;Initial Catalog=BD_Creditos;Integrated Security=True";
 
         //para ralizar operaciones de  generar base de datos y restaurar bases de datos
